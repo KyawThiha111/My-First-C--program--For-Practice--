@@ -1,0 +1,7 @@
+D:\UserData\SFU_Workspace\project03\BroCode\BroCode\bin\Debug\BroCode.exe.config
+D:\UserData\SFU_Workspace\project03\BroCode\BroCode\bin\Debug\BroCode.exe
+D:\UserData\SFU_Workspace\project03\BroCode\BroCode\bin\Debug\BroCode.pdb
+D:\UserData\SFU_Workspace\project03\BroCode\BroCode\obj\Debug\BroCode.csproj.AssemblyReference.cache
+D:\UserData\SFU_Workspace\project03\BroCode\BroCode\obj\Debug\BroCode.csproj.CoreCompileInputs.cache
+D:\UserData\SFU_Workspace\project03\BroCode\BroCode\obj\Debug\BroCode.exe
+D:\UserData\SFU_Workspace\project03\BroCode\BroCode\obj\Debug\BroCode.pdb

@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\UserData\\SFU_Workspace\\project03\\BroCode\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{63FC5BB0-260D-4740-82E3-25C10104260B}|BroCode\\BroCode.csproj|d:\\userdata\\sfu_workspace\\project03\\brocode\\brocode\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63FC5BB0-260D-4740-82E3-25C10104260B}|BroCode\\BroCode.csproj|solutionrelative:brocode\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\UserData\\SFU_Workspace\\project03\\BroCode\\BroCode\\Program.cs",
+              "RelativeDocumentMoniker": "BroCode\\Program.cs",
+              "ToolTip": "D:\\UserData\\SFU_Workspace\\project03\\BroCode\\BroCode\\Program.cs*",
+              "RelativeToolTip": "BroCode\\Program.cs*",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T11:59:13.025Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
